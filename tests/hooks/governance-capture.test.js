@@ -344,7 +344,7 @@ async function runTests() {
     const events = analyzeForGovernanceEvents({
       tool_name: 'Bash',
       tool_input: {
-        command: 'API_KEY="AKIAIOSFODNN7EXAMPLE" git push --force',
+        command: 'API_KEY=REDACTED git push --force',
       },
     });
 
